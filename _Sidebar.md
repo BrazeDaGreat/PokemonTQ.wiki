@@ -1,4 +1,4 @@
-* [FAQ](https://github.com/BrazeDaGreat/PokemonTQ/wiki)
+* [FAQ](https://github.com/BrazeDaGreat/PokemonTQ/wiki/FAQ)
 * [Discord](https://github.com/BrazeDaGreat/PokemonTQ/wiki)
 ### Game Mechanics
 * [Open World](https://github.com/BrazeDaGreat/PokemonTQ/wiki)
