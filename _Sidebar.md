@@ -1,3 +1,8 @@
+| Latest Version     | [Alpha v2.0](https://github.com/BrazeDaGreat/PokemonTQ/wiki/ReleaseLog) `(W.I.P)` |
+| ------------------ | -------------------- |
+| Essentials Version | [Essentials v19.1](https://essentialsdocs.fandom.com/wiki/Essentials_Docs_Wiki)     |
+
+
 * [FAQ](https://github.com/BrazeDaGreat/PokemonTQ/wiki/FAQ)
 * [Discord](https://github.com/BrazeDaGreat/PokemonTQ/wiki/Socials)
 
