@@ -14,7 +14,12 @@
 ### Online System
 * [Rotobot](https://github.com/BrazeDaGreat/PokemonTQ/wiki/Rotobot)
   * [Guess The Pokemon](https://github.com/BrazeDaGreat/PokemonTQ/wiki/GuessThePokemon)
-* [Online Functions](https://github.com/BrazeDaGreat/PokemonTQ/wiki/Online)
+* Online Functions
+  * [Depositing Pokemon](https://github.com/BrazeDaGreat/PokemonTQ/wiki/OnlineDeposit)
+  * [Withdrawing Pokemon](https://github.com/BrazeDaGreat/PokemonTQ/wiki/OnlineWithdraw)
+  * [Manipulating Money](https://github.com/BrazeDaGreat/PokemonTQ/wiki/OnlineMoney)
+  * [Gift Codes](https://github.com/BrazeDaGreat/PokemonTQ/wiki/OnlineGifts)
+  * [Auto-Update](https://github.com/BrazeDaGreat/PokemonTQ/wiki/AutoUpdate)
 
 ### Enhet
 * [Enhet Mainland Pokedex](https://github.com/BrazeDaGreat/PokemonTQ/wiki/EnhetPokedex)
